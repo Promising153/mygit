@@ -12,6 +12,10 @@ void func3() {
     printf("func1 written on clion!");
 }
 
+void func4() {
+    printf("func1 written on clion!");
+}
+
 int main() {
 //<<<<<<< HEAD
     printf("hello git in master!\n");
